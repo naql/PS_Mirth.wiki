@@ -1,0 +1,1 @@
+PS_Mirth is a PowerShell module written both as a PowerShell learning project and as a practical tool to be used in administering Mirth servers.  The cmdlets are intended to be used in combination, either interactively from the PowerShell window, or from a PowerShell script, like an _install_ script.
